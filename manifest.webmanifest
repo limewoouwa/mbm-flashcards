@@ -1,0 +1,30 @@
+{
+ "name": "Plan comptable flash",
+ "short_name": "Plan comptable",
+ "description": "Apprendre les numéros et noms des comptes",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f5f7fc",
+ "theme_color": "#2441b8",
+ "lang": "fr",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
